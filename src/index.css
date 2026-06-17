@@ -1,0 +1,146 @@
+/* Reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+*:not(dialog) {
+  margin: 0;
+}
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    interpolate-size: allow-keywords;
+  }
+}
+body {
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+p {
+  text-wrap: pretty;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  text-wrap: balance;
+}
+#root,
+#__next {
+  isolation: isolate;
+}
+
+
+/*
+  design token
+*/
+:root {
+  --color-red: oklch(0.6074 0.2195 23.59);
+  --color-green: oklch(0.56 0.14 150.78);
+  --color-blue: oklch(0.6074 0.2048 273.71);
+  --color-surface: oklch(0.9685 0 0);
+}
+
+
+/*
+  Card
+*/
+
+label, button {
+  cursor: pointer;
+}
+
+.card {
+  font-family: system-ui, sans-serif;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid oklch(from var(--color-surface) 0.85 c h);
+  background-color: var(--color-surface);
+}
+
+.card h2 {
+  margin-bottom: 12px;
+}
+
+.card [role="alert"] {
+  margin-bottom: 12px;
+}
+
+.card .spaces {
+  margin-bottom: 12px;
+}
+
+.member-list {
+  padding-left: 18px;
+  margin-bottom: 12px;
+}
+
+.interest-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.interest-form label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  gap: 4px;
+}
+
+.interest-form input {
+  padding: 8px;
+}
+
+.form-error {
+  color: var(--color-red);
+}
+
+.form-success {
+  color: var(--color-green);
+}
+
+.form-error p,
+.form-success p {
+  margin-bottom: 12px;
+}
+
+button {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 10px 12px;
+  border-radius: 2px;
+  border: 1px solid var(--color-blue);
+  background-color:var(--color-blue);
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
